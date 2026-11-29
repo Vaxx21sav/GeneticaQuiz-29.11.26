@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#176b4b">
+    <meta name="description" content="Genética Quiz: aprende las leyes de Mendel y genética mendeliana jugando.">
+
+    <title>Genética Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <h1>🧬 Genética Quiz</h1>
+            <p>¡Aprende genética mendeliana jugando!</p>
+        </header>
+
+        <!-- PANTALLA DE INICIO -->
+        <section id="inicio">
+            <div class="icono-inicio">🧬</div>
+
+            <h2>¡Pon a prueba tus conocimientos!</h2>
+
+            <p>
+                Descubre cuánto sabes sobre las leyes de Mendel,
+                los genes y la herencia genética.
+            </p>
+
+            <div class="informacion">
+                <span>10 preguntas</span>
+                <span>Dificultad mixta</span>
+                <span>4 alternativas</span>
+            </div>
+
+            <button class="boton-principal" onclick="iniciarJuego()">
+                Comenzar juego
+            </button>
+        </section>
+
+        <!-- PANTALLA DEL JUEGO -->
+        <section id="juego" class="oculto">
+
+            <div class="informacion-pregunta">
+                <p id="progreso">Pregunta 1 de 10</p>
+                <p id="contadorPuntos">Puntos: 0</p>
+            </div>
+
+            <div class="barra-progreso">
+                <div id="progresoVisual"></div>
+            </div>
+
+            <h2 id="pregunta"></h2>
+
+            <div id="opciones"></div>
+
+            <div id="explicacion" class="oculto"></div>
+
+            <button
+                id="siguiente"
+                class="boton-principal oculto"
+                onclick="siguientePregunta()">
+                Siguiente pregunta
+            </button>
+
+        </section>
+
+        <!-- PANTALLA DE RESULTADOS -->
+        <section id="resultado" class="oculto">
+
+            <div class="icono-inicio">🏆</div>
+
+            <h2>¡Trivia terminada!</h2>
+
+            <div id="puntaje"></div>
+
+            <div class="resultado-detalle">
+                <p id="mensajeResultado"></p>
+            </div>
+
+            <button
+                class="boton-principal"
+                onclick="reiniciarJuego()">
+                Volver a jugar
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- QR FLOTANTE -->
+    <div class="qr-flotante">
+        <img src="qr.png" alt="Código QR para acceder a Genética Quiz">
+        <span>¡Escanéame!</span>
+    </div>
+
+    <!-- BOTÓN DE SONIDO -->
+    <button
+        id="botonSonido"
+        class="boton-sonido"
+        onclick="alternarSonido()"
+        aria-label="Silenciar sonido"
+        title="Activar o desactivar sonido">
+        🔊
+    </button>
+
+    <!-- BOTÓN PARA SALIR -->
+    <button
+        id="botonSalir"
+        class="boton-salir oculto"
+        onclick="salirAlInicio()"
+        aria-label="Volver al inicio"
+        title="Salir al menú principal">
+        ✕
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
