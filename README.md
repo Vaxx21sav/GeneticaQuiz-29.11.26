@@ -1,1 +1,2 @@
-EDUMIND MERECIA GANAR XD:VVVV
+EduMind merecia ganar
+XD :VVV
